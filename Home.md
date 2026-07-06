@@ -1,5 +1,3 @@
-# DiGi.UI.Windows Wiki
-
 Win32 interop wrappers, native forms, system menu modifiers, and OS-level window integrations.
 
 * **Target Framework:** `net10.0-windows7.0`
